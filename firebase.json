@@ -1,0 +1,46 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "thal-ai-2cdb3",
+          "appId": "1:689392880723:android:a7a442695dbbb5b97c4aa6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "thal-ai-2cdb3",
+          "appId": "1:689392880723:ios:bee329797b6e77d27c4aa6",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "thal-ai-2cdb3",
+          "configurations": {
+            "android": "1:689392880723:android:a7a442695dbbb5b97c4aa6",
+            "ios": "1:689392880723:ios:bee329797b6e77d27c4aa6",
+            "web": "1:689392880723:web:9b578ddb720d5ca77c4aa6"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log"
+      ]
+    }
+  ]
+}
