@@ -211,8 +211,4 @@ This project is currently distributed without an open-source license — all rig
 
 <div align="center">
 
-Built by [**Karthikeya Annamraju**](https://github.com/karthikeya-annamraju)
-
-Made with ❤️ and Flutter
-
 </div>
